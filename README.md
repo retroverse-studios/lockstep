@@ -46,6 +46,10 @@ chapter is written yet.
   maps what it found. Not built yet.
 - [RetroVerse 2600](https://2600.retroverse.studio/): the games and the tools.
 
+## How it is made
+
+Michael Borck worked out the method while directing generative AI models to build Atari 2600 games, and the models wrote most of the code and the text here under his direction. He reviews and approves what is published.
+
 ## Licence
 
 The code is MIT ([LICENSE](LICENSE)). The writing is CC BY-NC-SA 4.0
