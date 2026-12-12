@@ -31,7 +31,7 @@ The Atari 2600, and the emulators the guide names as the way to get pictures fro
 - Nothing here runs, so nothing here has been tested.
 - The list of examples was a survey of the sibling projects on 2026-12-01. A file may have changed since, and the list says to check each one before quoting it.
 - The tests the guide describes live in the projects it points at, and are checked there.
-- Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/lockstep/issues).
+- Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/lockstep/issues) or send a pull request.
 
 ## The project history
 
