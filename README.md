@@ -48,7 +48,7 @@ chapter is written yet.
 
 ## How it is made
 
-Michael Borck worked out the method while directing generative AI models to build Atari 2600 games, and the models wrote most of the code and the text here under his direction. He reviews and approves what is published.
+Michael Borck worked out the method while directing generative AI models to build Atari 2600 games, and the models wrote most of the code and the text here under his direction. He reviews and approves what is published. [`AI-USE.md`](AI-USE.md) has the full account.
 
 ## Licence
 
