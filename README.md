@@ -42,8 +42,8 @@ chapter is written yet.
   cartridge framework and the cycle-exact 6507 most of the examples use.
 - [Cartwright](https://github.com/michael-borck/cartwright): make a game with
   no code, or with batari Basic or assembly.
-- Cartographer: a tool that plays any ROM by itself, with no model of it, and
-  maps what it found. Not built yet.
+- [Cartographer](https://cartographer.retroverse.studio/): a tool that plays a
+  ROM by itself, with no model of it, and searches for a way through.
 - [RetroVerse 2600](https://2600.retroverse.studio/): the games and the tools.
 
 ## How it is made
